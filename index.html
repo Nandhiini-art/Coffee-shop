@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brew & Bean Coffee</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <header id="home">
+    <nav class="navbar">
+      <div class="logo">Brew & Bean</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h1>Welcome to Brew & Bean</h1>
+      <p>Your daily dose of perfect coffee</p>
+        <img src="/images/background.png" style="width: 1000px; height: 500px;" alt="">
+    </div>
+  </header>
+  <section id="menu" class="section">
+    <h2>Our Menu</h2>
+    <ul class="menu-list">
+      <li><strong>Espresso</strong> - $3.00</li>
+      <li><strong>Cappuccino</strong> - $3.50</li>
+      <li><strong>Latte</strong> - $4.00</li>
+      <li><strong>Mocha</strong> - $4.50</li>
+    </ul>
+  </section>
+
+  <section id="gallery" class="section">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="images/Espresso.jpeg" alt="Coffee 1">
+      <img src="images/Cappuccino.jpeg" alt="Coffee 2">
+      <img src="images/latte.jpeg" alt="Coffee 3">
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="form-message"></p>
+  </section>
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>At Brew & Bean, we serve freshly brewed coffee made from the finest beans. Enjoy cozy vibes and premium blends in every sip.</p>
+  </section>
+  <footer>
+    <p>&copy; 2025 Brew & Bean. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
